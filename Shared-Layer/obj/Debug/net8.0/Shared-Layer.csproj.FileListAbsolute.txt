@@ -1,0 +1,11 @@
+D:\Work\Projects\School Site\Shared-Layer\bin\Debug\net8.0\Shared-Layer.deps.json
+D:\Work\Projects\School Site\Shared-Layer\bin\Debug\net8.0\Shared-Layer.dll
+D:\Work\Projects\School Site\Shared-Layer\bin\Debug\net8.0\Shared-Layer.pdb
+D:\Work\Projects\School Site\Shared-Layer\obj\Debug\net8.0\Shared-Layer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Work\Projects\School Site\Shared-Layer\obj\Debug\net8.0\Shared-Layer.AssemblyInfoInputs.cache
+D:\Work\Projects\School Site\Shared-Layer\obj\Debug\net8.0\Shared-Layer.AssemblyInfo.cs
+D:\Work\Projects\School Site\Shared-Layer\obj\Debug\net8.0\Shared-Layer.csproj.CoreCompileInputs.cache
+D:\Work\Projects\School Site\Shared-Layer\obj\Debug\net8.0\Shared-Layer.dll
+D:\Work\Projects\School Site\Shared-Layer\obj\Debug\net8.0\refint\Shared-Layer.dll
+D:\Work\Projects\School Site\Shared-Layer\obj\Debug\net8.0\Shared-Layer.pdb
+D:\Work\Projects\School Site\Shared-Layer\obj\Debug\net8.0\ref\Shared-Layer.dll

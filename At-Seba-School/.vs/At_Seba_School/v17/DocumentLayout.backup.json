@@ -1,0 +1,954 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Work\\Projects\\School Site\\At-Seba-School\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{43B0CC84-6CD0-4C7C-A57B-79DE46916CB4}|..\\Shared-Layer\\Shared-Layer.csproj|d:\\work\\projects\\school site\\shared-layer\\dtos\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEFF98FA-5459-4289-8739-BA1605414825}|At_Seba_School.csproj|d:\\work\\projects\\school site\\at-seba-school\\controllers\\educationalcontentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEFF98FA-5459-4289-8739-BA1605414825}|At_Seba_School.csproj|solutionrelative:controllers\\educationalcontentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A4046E-11C7-4A65-AE1C-F96A2CFA6E53}|..\\BLL\\BLL.csproj|d:\\work\\projects\\school site\\bll\\services\\interfaces\\ieducationalcontentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A4046E-11C7-4A65-AE1C-F96A2CFA6E53}|..\\BLL\\BLL.csproj|d:\\work\\projects\\school site\\bll\\services\\implementaion\\educationalcontentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\repositories\\interfaces\\headers\\itermrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\repositories\\implementations\\headers\\termrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\repositories\\implementations\\headers\\courserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\entities\\term.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\repositories\\implementations\\lessonrepo\\lessonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEFF98FA-5459-4289-8739-BA1605414825}|At_Seba_School.csproj|d:\\work\\projects\\school site\\at-seba-school\\controllers\\exercisescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEFF98FA-5459-4289-8739-BA1605414825}|At_Seba_School.csproj|solutionrelative:controllers\\exercisescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\entities\\exercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A4046E-11C7-4A65-AE1C-F96A2CFA6E53}|..\\BLL\\BLL.csproj|d:\\work\\projects\\school site\\bll\\services\\implementaion\\gamificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A4046E-11C7-4A65-AE1C-F96A2CFA6E53}|..\\BLL\\BLL.csproj|d:\\work\\projects\\school site\\bll\\services\\implementaion\\exerciseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43B0CC84-6CD0-4C7C-A57B-79DE46916CB4}|..\\Shared-Layer\\Shared-Layer.csproj|d:\\work\\projects\\school site\\shared-layer\\api responses\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEFF98FA-5459-4289-8739-BA1605414825}|At_Seba_School.csproj|d:\\work\\projects\\school site\\at-seba-school\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FEFF98FA-5459-4289-8739-BA1605414825}|At_Seba_School.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEFF98FA-5459-4289-8739-BA1605414825}|At_Seba_School.csproj|d:\\work\\projects\\school site\\at-seba-school\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FEFF98FA-5459-4289-8739-BA1605414825}|At_Seba_School.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\repositories\\implementations\\exercieses\\exerciserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\repositories\\interfaces\\exercieses\\iexerciserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\entities\\userprogress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\entities\\unit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\entities\\phase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\entities\\lesson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\entities\\grade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\entities\\exerciseoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A4046E-11C7-4A65-AE1C-F96A2CFA6E53}|..\\BLL\\BLL.csproj|d:\\work\\projects\\school site\\bll\\services\\interfaces\\iexerciseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\repositories\\implementations\\usersrepo\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\repositories\\implementations\\usersrepo\\userprogressrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\repositories\\implementations\\public\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\repositories\\implementations\\public\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\repositories\\implementations\\headers\\unitrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\repositories\\implementations\\headers\\phaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\repositories\\implementations\\headers\\graderepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\repositories\\implementations\\exercieses\\userexerciseattemptrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\repositories\\implementations\\exercieses\\exerciseoptionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\repositories\\interfaces\\usersrepo\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\repositories\\interfaces\\usersrepo\\iuserprogressrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\repositories\\interfaces\\public\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\repositories\\interfaces\\public\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\repositories\\interfaces\\lessonrepo\\ilessonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\repositories\\interfaces\\headers\\iunitrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\repositories\\interfaces\\headers\\iphaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\repositories\\interfaces\\headers\\igraderepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\repositories\\interfaces\\headers\\icourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\repositories\\interfaces\\exercieses\\iuserexerciseattemptrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\repositories\\interfaces\\exercieses\\iexerciseoptionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A4046E-11C7-4A65-AE1C-F96A2CFA6E53}|..\\BLL\\BLL.csproj|d:\\work\\projects\\school site\\bll\\services\\implementaion\\userservice\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A4046E-11C7-4A65-AE1C-F96A2CFA6E53}|..\\BLL\\BLL.csproj|d:\\work\\projects\\school site\\bll\\services\\implementaion\\userservice\\userprogressservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A4046E-11C7-4A65-AE1C-F96A2CFA6E53}|..\\BLL\\BLL.csproj|d:\\work\\projects\\school site\\bll\\services\\interfaces\\userservic\\iuserprogressservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A4046E-11C7-4A65-AE1C-F96A2CFA6E53}|..\\BLL\\BLL.csproj|d:\\work\\projects\\school site\\bll\\services\\interfaces\\userservic\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A4046E-11C7-4A65-AE1C-F96A2CFA6E53}|..\\BLL\\BLL.csproj|d:\\work\\projects\\school site\\bll\\services\\interfaces\\igamificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEFF98FA-5459-4289-8739-BA1605414825}|At_Seba_School.csproj|d:\\work\\projects\\school site\\at-seba-school\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEFF98FA-5459-4289-8739-BA1605414825}|At_Seba_School.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A4046E-11C7-4A65-AE1C-F96A2CFA6E53}|..\\BLL\\BLL.csproj|d:\\work\\projects\\school site\\bll\\mappers\\mappingconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Work\\Projects\\School Site\\DAL\\Migrations\\20250915155053_Edit Lesson Content and Adding Badg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Work\\Projects\\School Site\\DAL\\Migrations\\20250915154116_Edit Lesson Content and Adding Badg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEFF98FA-5459-4289-8739-BA1605414825}|At_Seba_School.csproj|d:\\work\\projects\\school site\\at-seba-school\\services\\serviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEFF98FA-5459-4289-8739-BA1605414825}|At_Seba_School.csproj|solutionrelative:services\\serviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B88A2D-3066-4C46-B296-D3824B4F15DD}|..\\DAL\\DAL.csproj|d:\\work\\projects\\school site\\dal\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EducationalContentService.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\BLL\\Services\\Implementaion\\EducationalContentService.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Services\\Implementaion\\EducationalContentService.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\BLL\\Services\\Implementaion\\EducationalContentService.cs",
+              "RelativeToolTip": "..\\BLL\\Services\\Implementaion\\EducationalContentService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA1wB0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T09:39:11.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EducationalContentController.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\At-Seba-School\\Controllers\\EducationalContentController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EducationalContentController.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\At-Seba-School\\Controllers\\EducationalContentController.cs",
+              "RelativeToolTip": "Controllers\\EducationalContentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T13:11:23.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TermRepository.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Implementations\\Headers\\TermRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repositories\\Implementations\\Headers\\TermRepository.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Implementations\\Headers\\TermRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repositories\\Implementations\\Headers\\TermRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T13:16:28.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IEducationalContentService.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\BLL\\Services\\Interfaces\\IEducationalContentService.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Services\\Interfaces\\IEducationalContentService.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\BLL\\Services\\Interfaces\\IEducationalContentService.cs",
+              "RelativeToolTip": "..\\BLL\\Services\\Interfaces\\IEducationalContentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T09:38:05.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Term.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Entities\\Term.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Entities\\Term.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Entities\\Term.cs",
+              "RelativeToolTip": "..\\DAL\\Entities\\Term.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T12:23:15.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CourseDto.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\Shared-Layer\\DTOs\\CourseDto.cs",
+              "RelativeDocumentMoniker": "..\\Shared-Layer\\DTOs\\CourseDto.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\Shared-Layer\\DTOs\\CourseDto.cs",
+              "RelativeToolTip": "..\\Shared-Layer\\DTOs\\CourseDto.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAA7wF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T18:48:17.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CourseRepository.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Implementations\\Headers\\CourseRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repositories\\Implementations\\Headers\\CourseRepository.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Implementations\\Headers\\CourseRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repositories\\Implementations\\Headers\\CourseRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T13:16:34.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ITermRepository.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Interfaces\\Headers\\ITermRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repositories\\Interfaces\\Headers\\ITermRepository.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Interfaces\\Headers\\ITermRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repositories\\Interfaces\\Headers\\ITermRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T13:14:25.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LessonRepository.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Implementations\\LessonRepo\\LessonRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repositories\\Implementations\\LessonRepo\\LessonRepository.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Implementations\\LessonRepo\\LessonRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repositories\\Implementations\\LessonRepo\\LessonRepository.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAA3wCoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T13:19:06.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Exercise.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Entities\\Exercise.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Entities\\Exercise.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Entities\\Exercise.cs",
+              "RelativeToolTip": "..\\DAL\\Entities\\Exercise.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAA8wB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T10:38:35.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ExercisesController.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\At-Seba-School\\Controllers\\ExercisesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ExercisesController.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\At-Seba-School\\Controllers\\ExercisesController.cs",
+              "RelativeToolTip": "Controllers\\ExercisesController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAgwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T13:12:12.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GamificationService.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\BLL\\Services\\Implementaion\\GamificationService.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Services\\Implementaion\\GamificationService.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\BLL\\Services\\Implementaion\\GamificationService.cs",
+              "RelativeToolTip": "..\\BLL\\Services\\Implementaion\\GamificationService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwF0AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T12:12:16.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ExerciseService.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\BLL\\Services\\Implementaion\\ExerciseService.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Services\\Implementaion\\ExerciseService.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\BLL\\Services\\Implementaion\\ExerciseService.cs",
+              "RelativeToolTip": "..\\BLL\\Services\\Implementaion\\ExerciseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T09:40:28.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Result.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\Shared-Layer\\API Responses\\Result.cs",
+              "RelativeDocumentMoniker": "..\\Shared-Layer\\API Responses\\Result.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\Shared-Layer\\API Responses\\Result.cs",
+              "RelativeToolTip": "..\\Shared-Layer\\API Responses\\Result.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T18:50:44.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ExerciseRepository.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Implementations\\Exercieses\\ExerciseRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repositories\\Implementations\\Exercieses\\ExerciseRepository.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Implementations\\Exercieses\\ExerciseRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repositories\\Implementations\\Exercieses\\ExerciseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T19:10:48.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UserProgress.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Entities\\UserProgress.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Entities\\UserProgress.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Entities\\UserProgress.cs",
+              "RelativeToolTip": "..\\DAL\\Entities\\UserProgress.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAmwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T10:38:44.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Entities\\User.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Entities\\User.cs",
+              "RelativeToolTip": "..\\DAL\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T11:16:39.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\At-Seba-School\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\At-Seba-School\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-18T14:34:21.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Unit.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Entities\\Unit.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Entities\\Unit.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Entities\\Unit.cs",
+              "RelativeToolTip": "..\\DAL\\Entities\\Unit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T16:44:13.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Phase.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Entities\\Phase.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Entities\\Phase.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Entities\\Phase.cs",
+              "RelativeToolTip": "..\\DAL\\Entities\\Phase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T16:44:01.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Grade.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Entities\\Grade.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Entities\\Grade.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Entities\\Grade.cs",
+              "RelativeToolTip": "..\\DAL\\Entities\\Grade.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T12:22:47.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Lesson.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Entities\\Lesson.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Entities\\Lesson.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Entities\\Lesson.cs",
+              "RelativeToolTip": "..\\DAL\\Entities\\Lesson.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAiwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T10:38:20.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\At-Seba-School\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\At-Seba-School\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-18T14:33:48.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IExerciseRepository.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Interfaces\\Exercieses\\IExerciseRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repositories\\Interfaces\\Exercieses\\IExerciseRepository.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Interfaces\\Exercieses\\IExerciseRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repositories\\Interfaces\\Exercieses\\IExerciseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T13:13:28.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ExerciseOption.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Entities\\ExerciseOption.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Entities\\ExerciseOption.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Entities\\ExerciseOption.cs",
+              "RelativeToolTip": "..\\DAL\\Entities\\ExerciseOption.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T11:15:52.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Course.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Entities\\Course.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Entities\\Course.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Entities\\Course.cs",
+              "RelativeToolTip": "..\\DAL\\Entities\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T11:16:03.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DAL.csproj",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\DAL.csproj",
+              "RelativeDocumentMoniker": "..\\DAL\\DAL.csproj",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\DAL.csproj",
+              "RelativeToolTip": "..\\DAL\\DAL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-10T16:00:47.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UserProgressRepository.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Implementations\\UsersRepo\\UserProgressRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repositories\\Implementations\\UsersRepo\\UserProgressRepository.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Implementations\\UsersRepo\\UserProgressRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repositories\\Implementations\\UsersRepo\\UserProgressRepository.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAkwCEAAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T14:14:10.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IExerciseService.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\BLL\\Services\\Interfaces\\IExerciseService.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Services\\Interfaces\\IExerciseService.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\BLL\\Services\\Interfaces\\IExerciseService.cs",
+              "RelativeToolTip": "..\\BLL\\Services\\Interfaces\\IExerciseService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAmwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T09:39:52.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Implementations\\Public\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repositories\\Implementations\\Public\\UnitOfWork.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Implementations\\Public\\UnitOfWork.cs",
+              "RelativeToolTip": "..\\DAL\\Repositories\\Implementations\\Public\\UnitOfWork.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAADEAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T09:14:23.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Implementations\\Public\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repositories\\Implementations\\Public\\GenericRepository.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Implementations\\Public\\GenericRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repositories\\Implementations\\Public\\GenericRepository.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAowBMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T12:25:28.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UnitRepository.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Implementations\\Headers\\UnitRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repositories\\Implementations\\Headers\\UnitRepository.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Implementations\\Headers\\UnitRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repositories\\Implementations\\Headers\\UnitRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBAAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T13:17:01.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "PhaseRepository.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Implementations\\Headers\\PhaseRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repositories\\Implementations\\Headers\\PhaseRepository.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Implementations\\Headers\\PhaseRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repositories\\Implementations\\Headers\\PhaseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T12:58:01.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Implementations\\UsersRepo\\UserRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repositories\\Implementations\\UsersRepo\\UserRepository.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Implementations\\UsersRepo\\UserRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repositories\\Implementations\\UsersRepo\\UserRepository.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T14:22:00.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "GradeRepository.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Implementations\\Headers\\GradeRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repositories\\Implementations\\Headers\\GradeRepository.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Implementations\\Headers\\GradeRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repositories\\Implementations\\Headers\\GradeRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBAAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T12:21:15.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "UserExerciseAttemptRepository.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Implementations\\Exercieses\\UserExerciseAttemptRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repositories\\Implementations\\Exercieses\\UserExerciseAttemptRepository.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Implementations\\Exercieses\\UserExerciseAttemptRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repositories\\Implementations\\Exercieses\\UserExerciseAttemptRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T12:23:24.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Interfaces\\UsersRepo\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repositories\\Interfaces\\UsersRepo\\IUserRepository.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Interfaces\\UsersRepo\\IUserRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repositories\\Interfaces\\UsersRepo\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T13:14:54.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IUserProgressRepository.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Interfaces\\UsersRepo\\IUserProgressRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repositories\\Interfaces\\UsersRepo\\IUserProgressRepository.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Interfaces\\UsersRepo\\IUserProgressRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repositories\\Interfaces\\UsersRepo\\IUserProgressRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T13:11:57.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Interfaces\\Public\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repositories\\Interfaces\\Public\\IUnitOfWork.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Interfaces\\Public\\IUnitOfWork.cs",
+              "RelativeToolTip": "..\\DAL\\Repositories\\Interfaces\\Public\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T13:07:14.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Interfaces\\Public\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repositories\\Interfaces\\Public\\IGenericRepository.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Interfaces\\Public\\IGenericRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repositories\\Interfaces\\Public\\IGenericRepository.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA3wAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T12:30:05.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ILessonRepository.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Interfaces\\LessonRepo\\ILessonRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repositories\\Interfaces\\LessonRepo\\ILessonRepository.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Interfaces\\LessonRepo\\ILessonRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repositories\\Interfaces\\LessonRepo\\ILessonRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBIAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T19:09:30.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "IPhaseRepository.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Interfaces\\Headers\\IPhaseRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repositories\\Interfaces\\Headers\\IPhaseRepository.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Interfaces\\Headers\\IPhaseRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repositories\\Interfaces\\Headers\\IPhaseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T13:14:17.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ExerciseOptionRepository.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Implementations\\Exercieses\\ExerciseOptionRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repositories\\Implementations\\Exercieses\\ExerciseOptionRepository.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Implementations\\Exercieses\\ExerciseOptionRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repositories\\Implementations\\Exercieses\\ExerciseOptionRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBAAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T13:18:43.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IGradeRepository.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Interfaces\\Headers\\IGradeRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repositories\\Interfaces\\Headers\\IGradeRepository.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Interfaces\\Headers\\IGradeRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repositories\\Interfaces\\Headers\\IGradeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T09:11:27.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ICourseRepository.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Interfaces\\Headers\\ICourseRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repositories\\Interfaces\\Headers\\ICourseRepository.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Interfaces\\Headers\\ICourseRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repositories\\Interfaces\\Headers\\ICourseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T13:14:02.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "IUserExerciseAttemptRepository.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Interfaces\\Exercieses\\IUserExerciseAttemptRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repositories\\Interfaces\\Exercieses\\IUserExerciseAttemptRepository.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Interfaces\\Exercieses\\IUserExerciseAttemptRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repositories\\Interfaces\\Exercieses\\IUserExerciseAttemptRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T12:22:54.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "IExerciseOptionRepository.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Interfaces\\Exercieses\\IExerciseOptionRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repositories\\Interfaces\\Exercieses\\IExerciseOptionRepository.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Interfaces\\Exercieses\\IExerciseOptionRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repositories\\Interfaces\\Exercieses\\IExerciseOptionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T13:13:20.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IUnitRepository.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Interfaces\\Headers\\IUnitRepository.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repositories\\Interfaces\\Headers\\IUnitRepository.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Repositories\\Interfaces\\Headers\\IUnitRepository.cs",
+              "RelativeToolTip": "..\\DAL\\Repositories\\Interfaces\\Headers\\IUnitRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T12:11:31.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\BLL\\Services\\Implementaion\\UserService\\UserService.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Services\\Implementaion\\UserService\\UserService.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\BLL\\Services\\Implementaion\\UserService\\UserService.cs",
+              "RelativeToolTip": "..\\BLL\\Services\\Implementaion\\UserService\\UserService.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAswEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T20:24:14.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "UserProgressService.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\BLL\\Services\\Implementaion\\UserService\\UserProgressService.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Services\\Implementaion\\UserService\\UserProgressService.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\BLL\\Services\\Implementaion\\UserService\\UserProgressService.cs",
+              "RelativeToolTip": "..\\BLL\\Services\\Implementaion\\UserService\\UserProgressService.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwDcAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T15:34:49.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "IUserProgressService.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\BLL\\Services\\Interfaces\\UserServic\\IUserProgressService.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Services\\Interfaces\\UserServic\\IUserProgressService.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\BLL\\Services\\Interfaces\\UserServic\\IUserProgressService.cs",
+              "RelativeToolTip": "..\\BLL\\Services\\Interfaces\\UserServic\\IUserProgressService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T15:34:16.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\BLL\\Services\\Interfaces\\UserServic\\IUserService.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Services\\Interfaces\\UserServic\\IUserService.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\BLL\\Services\\Interfaces\\UserServic\\IUserService.cs",
+              "RelativeToolTip": "..\\BLL\\Services\\Interfaces\\UserServic\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T20:21:47.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "IGamificationService.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\BLL\\Services\\Interfaces\\IGamificationService.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Services\\Interfaces\\IGamificationService.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\BLL\\Services\\Interfaces\\IGamificationService.cs",
+              "RelativeToolTip": "..\\BLL\\Services\\Interfaces\\IGamificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T12:11:41.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\At-Seba-School\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\At-Seba-School\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T13:09:12.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "MappingConfig.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\BLL\\Mappers\\MappingConfig.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Mappers\\MappingConfig.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\BLL\\Mappers\\MappingConfig.cs",
+              "RelativeToolTip": "..\\BLL\\Mappers\\MappingConfig.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAQwEAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T20:39:40.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "UserConfiguration.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Configurations\\UserConfiguration.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Configurations\\UserConfiguration.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Configurations\\UserConfiguration.cs",
+              "RelativeToolTip": "..\\DAL\\Configurations\\UserConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAO0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T15:44:48.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Entities\\BaseEntity.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "..\\DAL\\Entities\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T11:16:00.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "20250915154116_Edit Lesson Content and Adding Badg.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Migrations\\20250915154116_Edit Lesson Content and Adding Badg.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Migrations\\20250915154116_Edit Lesson Content and Adding Badg.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Migrations\\20250915154116_Edit Lesson Content and Adding Badg.cs",
+              "RelativeToolTip": "..\\DAL\\Migrations\\20250915154116_Edit Lesson Content and Adding Badg.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T15:41:16.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "20250915155053_Edit Lesson Content and Adding Badg.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Migrations\\20250915155053_Edit Lesson Content and Adding Badg.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Migrations\\20250915155053_Edit Lesson Content and Adding Badg.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Migrations\\20250915155053_Edit Lesson Content and Adding Badg.cs",
+              "RelativeToolTip": "..\\DAL\\Migrations\\20250915155053_Edit Lesson Content and Adding Badg.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T15:50:53.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "ServiceExtensions.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\At-Seba-School\\Services\\ServiceExtensions.cs",
+              "RelativeDocumentMoniker": "Services\\ServiceExtensions.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\At-Seba-School\\Services\\ServiceExtensions.cs",
+              "RelativeToolTip": "Services\\ServiceExtensions.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAQwDgAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T12:08:22.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Work\\Projects\\School Site\\DAL\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Context\\AppDbContext.cs",
+              "ToolTip": "D:\\Work\\Projects\\School Site\\DAL\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "..\\DAL\\Context\\AppDbContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBMAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T15:27:09.173Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
